@@ -1,0 +1,62 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to left, #e2a139, #f9d423);
+  height: 100vh;
+}
+.coin-toss-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto', sans-serif;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  margin: auto;
+}
+
+.heading {
+  color: #a35200;
+}
+
+.sub-heading {
+  color: #334155;
+  margin-bottom: 20px;
+  font-family: 'Roboto';
+}
+
+.coin-image {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 20px;
+}
+
+.toss-button {
+  background: linear-gradient(to left, #e2a139, #f9d423);
+  font-family: 'Roboto';
+  color: #a35200;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.toss-button:hover {
+  background-color: #a35200;
+}
+
+.counts-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 16px;
+  font-family: 'Roboto';
+  color: #334155;
+}
